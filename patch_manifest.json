@@ -1,9 +1,9 @@
 {
-    "patch_version":  61,
+    "patch_version":  63,
     "min_base_version":  53,
-    "pck_url":  "https://github.com/clonolyxn/kssr-rpg-updates/releases/download/v61/kssr_patch_v61.pck",
-    "sha256":  "eeb59740f17cce844aa758f6dfd0fd0f29efb622c4a601a936dc107bf62a5c1d",
-    "notes":  "addon force auto update ingame",
+    "pck_url":  "https://github.com/clonolyxn/kssr-rpg-updates/releases/download/v63/kssr_patch_v63.pck",
+    "sha256":  "856906eec3c56425cf6dbf9b775f93eaafac0a22b63b530774834fef7f430692",
+    "notes":  "fix bug",
     "server_ip":  "analyzing-norms.tun.ply.gg",
     "fallback_ip":  "147.185.221.220",
     "server_port":  10750

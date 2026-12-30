@@ -40,6 +40,5 @@
     "require_account_pin":  false,
     "block_cheat_tools":  true,
     "block_rooted_android":  true,
-    "block_emulator_android":  true,
-    "admin_pin":  "2026"
+    "block_emulator_android":  true
 }

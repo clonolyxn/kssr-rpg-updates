@@ -1,10 +1,10 @@
 {
-    "patch_version":  91,
-    "min_base_version":  79,
-    "pck_url":  "https://github.com/clonolyxn/kssr-rpg-updates/releases/download/v91/kssr_patch_v91.pck",
-    "sha256":  "3284d76c55dd87770528b88fae521a30adaf310f4c5e65bea936adfe3b3da32f",
-    "notes":  "fix game security",
-    "server_ip":  "analyzing-norms.tun.ply.gg",
-    "fallback_ip":  "147.185.221.220",
-    "server_port":  10750
+  "patch_version": 53,
+  "min_base_version": 53,
+  "pck_url": "",
+  "sha256": "",
+  "notes": "KSSR RPG 3D v53 \u2014 Versi asas siap Auto-Update OTA (by Clonolyxn).",
+  "server_ip": "analyzing-norms.tun.ply.gg",
+  "fallback_ip": "147.185.221.220",
+  "server_port": 10750
 }

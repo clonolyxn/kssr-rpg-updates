@@ -1,5 +1,5 @@
 {
-    "updated_unix":  1798667849,
+    "updated_unix":  1798677787,
     "exp_mult_global":  5,
     "exp_mult_offline":  1,
     "exp_mult_online":  1,
@@ -35,6 +35,51 @@
     "booster_checkout_url":  "",
     "redeem_verify_url":  "",
     "support_message":  "",
+    "support_contact_url":  "https://t.me/KSSR_3D_bot",
+    "booster_packs":  {
+                          "kssr_exp_2x_1h":  {
+                                                 "name":  "Booster EXP 2x (1 Jam)",
+                                                 "price_rm":  1,
+                                                 "duration_min":  60,
+                                                 "exp_mult":  2,
+                                                 "gold_mult":  1
+                                             },
+                          "kssr_exp_2x_3h":  {
+                                                 "name":  "Booster EXP 2x (2 Jam)",
+                                                 "price_rm":  2,
+                                                 "duration_min":  180,
+                                                 "exp_mult":  2,
+                                                 "gold_mult":  1
+                                             },
+                          "kssr_gold_2x_1h":  {
+                                                  "name":  "Booster Emas 2x (1 Jam)",
+                                                  "price_rm":  1.5,
+                                                  "duration_min":  60,
+                                                  "exp_mult":  1,
+                                                  "gold_mult":  2
+                                              },
+                          "kssr_gold_2x_3h":  {
+                                                  "name":  "Booster Emas 2x (2 Jam)",
+                                                  "price_rm":  3,
+                                                  "duration_min":  180,
+                                                  "exp_mult":  1,
+                                                  "gold_mult":  2
+                                              },
+                          "kssr_combo_2x_2h":  {
+                                                   "name":  "Kombo EXP + Emas 2.5x (3 Jam)",
+                                                   "price_rm":  9.9,
+                                                   "duration_min":  180,
+                                                   "exp_mult":  2.5,
+                                                   "gold_mult":  2.5
+                                               },
+                          "kssr_combo_3x_1h":  {
+                                                   "name":  "Super EXP + Emas 3x (1 Jam)",
+                                                   "price_rm":  12.9,
+                                                   "duration_min":  60,
+                                                   "exp_mult":  3.5,
+                                                   "gold_mult":  3.5
+                                               }
+                      },
     "anticheat_enabled":  true,
     "anticheat_autoban_strikes":  5,
     "require_account_pin":  false,

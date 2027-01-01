@@ -1,9 +1,9 @@
 {
-    "patch_version":  102,
+    "patch_version":  103,
     "min_base_version":  79,
-    "pck_url":  "https://github.com/clonolyxn/kssr-rpg-updates/releases/download/v102/kssr_patch_v102.pck",
-    "sha256":  "035a05a905fb1e8848ac964292956de77b9a01cf647d59adb5f432e5bc037032",
-    "notes":  "fix map",
+    "pck_url":  "https://github.com/clonolyxn/kssr-rpg-updates/releases/download/v103/kssr_patch_v103.pck",
+    "sha256":  "27c05d3fd879556576bc62142b1ccb39a0ce644fec5de54364da750e0ff1041d",
+    "notes":  "fix animation",
     "server_ip":  "analyzing-norms.tun.ply.gg",
     "fallback_ip":  "147.185.221.220",
     "server_port":  10750

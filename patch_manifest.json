@@ -1,9 +1,9 @@
 {
-    "patch_version":  99,
+    "patch_version":  100,
     "min_base_version":  79,
-    "pck_url":  "https://github.com/clonolyxn/kssr-rpg-updates/releases/download/v99/kssr_patch_v99.pck",
+    "pck_url":  "https://github.com/clonolyxn/kssr-rpg-updates/releases/download/v100/kssr_patch_v100.pck",
     "sha256":  "5a712a4cdfa4e3603ea8131762ea3b96edb5d4071d6d72337815c04e6fa0d738",
-    "notes":  "fix loading screen",
+    "notes":  "Kemas kini KSSR RPG 3D v100",
     "server_ip":  "analyzing-norms.tun.ply.gg",
     "fallback_ip":  "147.185.221.220",
     "server_port":  10750
